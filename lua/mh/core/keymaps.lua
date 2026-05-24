@@ -21,9 +21,9 @@ keymap.set("n", "z[", "[s", { desc = "Jump to previous incorrect spelling" })
 keymap.set("n", "z]", "]s", { desc = "Jump to next incorrect spelling" })
 
 -- auto-session
-keymap.set("n", "<leader>wr", "<cmd>AutoSession restore<CR>", { desc = "restore session for cwd" })                   -- restore last workspace session for current directory
-keymap.set("n", "<leader>ws", "<cmd>AutoSession save<CR>", { desc = "save session for auto session root dir" })       -- save workspace session for current working directory
-keymap.set("n", "<leader>wv", "<cmd>Telescope session-lens<CR>", { desc = "save session for auto session root dir" }) -- save workspace session for current working directory
+keymap.set("n", "<leader>wr", "<cmd>AutoSession restore<CR>", { desc = "restore session for cwd" })
+keymap.set("n", "<leader>ws", "<cmd>AutoSession save<CR>", { desc = "save session for auto session root dir" })
+keymap.set("n", "<leader>wv", "<cmd>Telescope session-lens<CR>", { desc = "list saved sessions" })
 
 -- Enable word wrap
 keymap.set("n", "<leader>ww", "<cmd>set linebreak<CR><cmd>set wrap<CR>", { desc = "enable line breaks" })
